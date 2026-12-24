@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical_2</title>
+    <link rel="stylesheet" href="Practical2.css">
+</head>
+<h1 align ="center">Registration Form</h1>
+<hr><br>
+<h1 align ="center">Student Registration</h1>
+<div>
+   <center> <form method="post" action="submit.php">
+        <label for="full name">Name:</label>
+        <input type="text" id="full name" name="full name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for ="phone number">Mobile Number:</label>
+      <input type="tel" id="phone number" name="phone number" required><br></br>
+        <label for ="gender">Gender:</label>
+      <input type="radio" id="male" name="Gender" value="male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="Gender" value="female" required>
+      <label for="female">Female</label><br></br>
+      
+     <label for="course">Course:</label>
+        <select id="course" name="course" required>
+            <option value="">Select a course</option>
+            <option value="bca">B.Tech</option>
+            <option value="bsc">BCOM</option>
+            <option value="bcom">BCA</option>
+        </select><br><br>
+      
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form></center>
+</div>
+
+<body>
+    
+</body>
+</html>
